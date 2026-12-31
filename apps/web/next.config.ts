@@ -7,6 +7,8 @@ const withNextIntl = createNextIntlPlugin(
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+
+  transpilePackages: ["@blinka/ui"],
 };
 
 export default withNextIntl(nextConfig);
