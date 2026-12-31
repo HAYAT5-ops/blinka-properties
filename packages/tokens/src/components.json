@@ -1,0 +1,52 @@
+{
+  "button": {
+    "radius": {
+      "$value": "{radius.md}",
+      "$type": "dimension"
+    },
+    "height": {
+      "sm": {
+        "$value": "36px",
+        "$type": "dimension"
+      },
+      "md": {
+        "$value": "44px",
+        "$type": "dimension"
+      },
+      "lg": {
+        "$value": "52px",
+        "$type": "dimension"
+      }
+    }
+  },
+  "input": {
+    "radius": {
+      "$value": "{radius.md}",
+      "$type": "dimension"
+    },
+    "height": {
+      "$value": "48px",
+      "$type": "dimension"
+    }
+  },
+  "card": {
+    "radius": {
+      "$value": "{radius.lg}",
+      "$type": "dimension"
+    },
+    "padding": {
+      "$value": "{space.6}",
+      "$type": "dimension"
+    }
+  },
+  "modal": {
+    "radius": {
+      "$value": "{radius.lg}",
+      "$type": "dimension"
+    },
+    "padding": {
+      "$value": "{space.8}",
+      "$type": "dimension"
+    }
+  }
+}

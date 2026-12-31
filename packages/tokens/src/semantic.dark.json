@@ -1,0 +1,32 @@
+{
+  "bg": {
+    "canvas": { "$value": "#080F24", "$type": "color" },
+    "surface": { "$value": "#0E1838", "$type": "color" },
+    "muted": { "$value": "#111C40", "$type": "color" },
+    "inverse": { "$value": "#F3F6F8", "$type": "color" }
+  },
+  "text": {
+    "primary": { "$value": "#F3F6F8", "$type": "color" },
+    "secondary": { "$value": "#C5CDD9", "$type": "color" },
+    "link": { "$value": "#12B8D0", "$type": "color" }
+  },
+  "action": {
+    "primary": { "$value": "#12B8D0", "$type": "color" },
+    "onPrimary": { "$value": "#080F24", "$type": "color" },
+    "accent": { "$value": "#12B8D0", "$type": "color" }
+  },
+  "status": {
+    "success": { "$value": "#31B978", "$type": "color" },
+    "successText": { "$value": "#1D7A4E", "$type": "color" },
+    "warning": { "$value": "#F4B400", "$type": "color" },
+    "warningText": { "$value": "#8A5A00", "$type": "color" },
+    "danger": { "$value": "#C62828", "$type": "color" }
+  },
+  "border": {
+    "subtle": { "$value": "#263453", "$type": "color" },
+    "control": { "$value": "#8590A3", "$type": "color" }
+  },
+  "focus": {
+    "ring": { "$value": "#12B8D0", "$type": "color" }
+  }
+}

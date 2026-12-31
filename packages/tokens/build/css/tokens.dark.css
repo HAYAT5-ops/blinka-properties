@@ -1,0 +1,69 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+[data-theme="dark"] {
+  --bk-color-navy-700: #172554;
+  --bk-color-navy-900: #0e1838;
+  --bk-color-turquoise-400: #12b8d0;
+  --bk-color-turquoise-700: #0b7285;
+  --bk-color-neutral-0: #ffffff;
+  --bk-color-neutral-50: #f3f6f8;
+  --bk-color-neutral-500: #5e6678;
+  --bk-color-teal-400: #31b978;
+  --bk-color-teal-700: #1d7a4e;
+  --bk-color-yellow-400: #f4b400;
+  --bk-color-yellow-700: #8a5a00;
+  --bk-color-red-600: #c62828;
+  --bk-space-1: 4px;
+  --bk-space-2: 8px;
+  --bk-space-3: 12px;
+  --bk-space-4: 16px;
+  --bk-space-5: 20px;
+  --bk-space-6: 24px;
+  --bk-space-8: 32px;
+  --bk-space-10: 40px;
+  --bk-space-12: 48px;
+  --bk-space-16: 64px;
+  --bk-space-24: 96px;
+  --bk-radius-sm: 6px;
+  --bk-radius-md: 12px;
+  --bk-radius-lg: 24px;
+  --bk-radius-full: 9999px;
+  --bk-font-display: Outfit;
+  --bk-font-text: 'Noto Sans';
+  --bk-font-ethiopic: 'Noto Sans Ethiopic';
+  --bk-motion-instant: 0.1s;
+  --bk-motion-quick: 0.16s;
+  --bk-motion-base: 0.24s;
+  --bk-motion-exit: 0.18s;
+  --bk-motion-signature: 0.9s;
+  --bk-button-radius: 12px;
+  --bk-button-height-sm: 36px;
+  --bk-button-height-md: 44px;
+  --bk-button-height-lg: 52px;
+  --bk-input-radius: 12px;
+  --bk-input-height: 48px;
+  --bk-card-radius: 24px;
+  --bk-card-padding: 24px;
+  --bk-modal-radius: 24px;
+  --bk-modal-padding: 32px;
+  --bk-bg-canvas: #080f24;
+  --bk-bg-surface: #0e1838;
+  --bk-bg-muted: #111c40;
+  --bk-bg-inverse: #f3f6f8;
+  --bk-text-primary: #f3f6f8;
+  --bk-text-secondary: #c5cdd9;
+  --bk-text-link: #12b8d0;
+  --bk-action-primary: #12b8d0;
+  --bk-action-on-primary: #080f24;
+  --bk-action-accent: #12b8d0;
+  --bk-status-success: #31b978;
+  --bk-status-success-text: #1d7a4e;
+  --bk-status-warning: #f4b400;
+  --bk-status-warning-text: #8a5a00;
+  --bk-status-danger: #c62828;
+  --bk-border-subtle: #263453;
+  --bk-border-control: #8590a3;
+  --bk-focus-ring: #12b8d0;
+}

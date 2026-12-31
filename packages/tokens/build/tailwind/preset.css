@@ -1,0 +1,20 @@
+@theme {
+  --color-navy-700: var(--bk-color-navy-700);
+  --color-navy-900: var(--bk-color-navy-900);
+
+  --color-turquoise-400: var(--bk-color-turquoise-400);
+  --color-turquoise-700: var(--bk-color-turquoise-700);
+
+  --color-neutral-0: var(--bk-color-neutral-0);
+  --color-neutral-50: var(--bk-color-neutral-50);
+  --color-neutral-500: var(--bk-color-neutral-500);
+
+  --color-success: var(--bk-status-success);
+  --color-warning: var(--bk-status-warning);
+  --color-danger: var(--bk-status-danger);
+
+  --radius-sm: var(--bk-radius-sm);
+  --radius-md: var(--bk-radius-md);
+  --radius-lg: var(--bk-radius-lg);
+  --radius-full: var(--bk-radius-full);
+}

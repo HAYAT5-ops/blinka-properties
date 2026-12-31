@@ -1,0 +1,37 @@
+﻿# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+# Next.js
+.next/
+out/
+# Build and test output
+coverage/
+.turbo/
+# Environment variables
+.env
+.env.*
+!.env.example
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+# Operating system
+.DS_Store
+Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Original font source files (web uses WOFF2)
+apps/web/public/fonts/noto-sans-source/
+apps/web/public/fonts/noto-sans-ethiopic-source/
+
+# Outfit source files (web uses WOFF2)
+apps/web/public/fonts/outfit/*.ttf
+apps/web/public/fonts/outfit/static/
+
+apps/web/public/fonts/outfit/README.txt

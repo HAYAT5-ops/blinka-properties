@@ -1,0 +1,85 @@
+﻿{
+  "Common": {
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "viewAll": "View all",
+    "seeMore": "See more",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "language": "Language"
+  },
+  "Navigation": {
+    "home": "Home",
+    "buy": "Buy",
+    "rent": "Rent",
+    "agents": "Agents",
+    "developers": "Developers",
+    "listProperty": "List a property",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "myAccount": "My account"
+  },
+  "Home": {
+    "title": "Find a place to call home",
+    "subtitle": "Discover properties that match your lifestyle and budget.",
+    "searchPlaceholder": "Search by location, property type or keyword",
+    "featuredListings": "Featured properties",
+    "latestListings": "Latest properties",
+    "exploreProperties": "Explore properties",
+    "trustedMarketplace": "Your trusted property marketplace"
+  },
+  "Search": {
+    "title": "Find your property",
+    "location": "Location",
+    "propertyType": "Property type",
+    "priceRange": "Price range",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "minPrice": "Minimum price",
+    "maxPrice": "Maximum price",
+    "filters": "Filters",
+    "sortBy": "Sort by",
+    "noResults": "No properties found",
+    "clearFilters": "Clear filters"
+  },
+  "Listing": {
+    "forSale": "For sale",
+    "forRent": "For rent",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "area": "Area",
+    "description": "Description",
+    "amenities": "Amenities",
+    "location": "Location",
+    "contactLister": "Contact lister",
+    "saveListing": "Save property",
+    "shareListing": "Share property",
+    "reportListing": "Report listing",
+    "price": "Price"
+  },
+  "Auth": {
+    "welcomeBack": "Welcome back",
+    "createAccount": "Create your account",
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "resetPassword": "Reset password"
+  },
+  "Footer": {
+    "about": "About Blinka",
+    "contact": "Contact us",
+    "privacy": "Privacy policy",
+    "terms": "Terms and conditions",
+    "copyright": "All rights reserved."
+  }
+}

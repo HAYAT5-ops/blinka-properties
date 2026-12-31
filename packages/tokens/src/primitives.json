@@ -1,0 +1,120 @@
+
+{
+  "color": {
+    "navy": {
+      "700": {
+        "$value": "#172554",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#0E1838",
+        "$type": "color"
+      }
+    },
+    "turquoise": {
+      "400": {
+        "$value": "#12B8D0",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#0B7285",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "0": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "50": {
+        "$value": "#F3F6F8",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#5E6678",
+        "$type": "color"
+      }
+    },
+    "teal": {
+      "400": {
+        "$value": "#31B978",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#1D7A4E",
+        "$type": "color"
+      }
+    },
+    "yellow": {
+      "400": {
+        "$value": "#F4B400",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#8A5A00",
+        "$type": "color"
+      }
+    },
+    "red": {
+      "600": {
+        "$value": "#C62828",
+        "$type": "color"
+      }
+    }
+  },
+  "space": {
+    "1": { "$value": "4px", "$type": "dimension" },
+    "2": { "$value": "8px", "$type": "dimension" },
+    "3": { "$value": "12px", "$type": "dimension" },
+    "4": { "$value": "16px", "$type": "dimension" },
+    "5": { "$value": "20px", "$type": "dimension" },
+    "6": { "$value": "24px", "$type": "dimension" },
+    "8": { "$value": "32px", "$type": "dimension" },
+    "10": { "$value": "40px", "$type": "dimension" },
+    "12": { "$value": "48px", "$type": "dimension" },
+    "16": { "$value": "64px", "$type": "dimension" },
+    "24": { "$value": "96px", "$type": "dimension" }
+  },
+  "radius": {
+    "sm": { "$value": "6px", "$type": "dimension" },
+    "md": { "$value": "12px", "$type": "dimension" },
+    "lg": { "$value": "24px", "$type": "dimension" },
+    "full": { "$value": "9999px", "$type": "dimension" }
+  },
+  "font": {
+    "display": {
+      "$value": "Outfit",
+      "$type": "fontFamily"
+    },
+    "text": {
+      "$value": "Noto Sans",
+      "$type": "fontFamily"
+    },
+    "ethiopic": {
+      "$value": "Noto Sans Ethiopic",
+      "$type": "fontFamily"
+    }
+  },
+  "motion": {
+    "instant": {
+      "$value": "100ms",
+      "$type": "duration"
+    },
+    "quick": {
+      "$value": "160ms",
+      "$type": "duration"
+    },
+    "base": {
+      "$value": "240ms",
+      "$type": "duration"
+    },
+    "exit": {
+      "$value": "180ms",
+      "$type": "duration"
+    },
+    "signature": {
+      "$value": "900ms",
+      "$type": "duration"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "Common": {
+    "search": "ፈልግ",
+    "cancel": "ሰርዝ",
+    "save": "አስቀምጥ",
+    "delete": "አጥፋ",
+    "edit": "አስተካክል",
+    "submit": "አስገባ",
+    "loading": "በመጫን ላይ...",
+    "viewAll": "ሁሉንም ይመልከቱ",
+    "seeMore": "ተጨማሪ ይመልከቱ",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "close": "ዝጋ",
+    "language": "ቋንቋ"
+  },
+  "Navigation": {
+    "home": "መነሻ",
+    "buy": "ይግዙ",
+    "rent": "ይከራዩ",
+    "agents": "ወኪሎች",
+    "developers": "ገንቢዎች",
+    "listProperty": "ንብረት ያስመዝግቡ",
+    "signIn": "ይግቡ",
+    "signUp": "መለያ ይፍጠሩ",
+    "myAccount": "የእኔ መለያ"
+  },
+  "Home": {
+    "title": "የራስዎን ቤት ያግኙ",
+    "subtitle": "ከአኗኗርዎ እና ከበጀትዎ ጋር የሚስማሙ ንብረቶችን ያግኙ።",
+    "searchPlaceholder": "በአካባቢ፣ በንብረት አይነት ወይም በቁልፍ ቃል ይፈልጉ",
+    "featuredListings": "ተለይተው የቀረቡ ንብረቶች",
+    "latestListings": "አዳዲስ ንብረቶች",
+    "exploreProperties": "ንብረቶችን ያስሱ",
+    "trustedMarketplace": "የሚታመን የንብረት ገበያዎ"
+  },
+  "Search": {
+    "title": "ንብረትዎን ያግኙ",
+    "location": "አካባቢ",
+    "propertyType": "የንብረት አይነት",
+    "priceRange": "የዋጋ ክልል",
+    "bedrooms": "መኝታ ክፍሎች",
+    "bathrooms": "መታጠቢያ ክፍሎች",
+    "minPrice": "ዝቅተኛ ዋጋ",
+    "maxPrice": "ከፍተኛ ዋጋ",
+    "filters": "ማጣሪያዎች",
+    "sortBy": "ደርድር በ",
+    "noResults": "ምንም ንብረት አልተገኘም",
+    "clearFilters": "ማጣሪያዎችን አጽዳ"
+  },
+  "Listing": {
+    "forSale": "ለሽያጭ",
+    "forRent": "ለኪራይ",
+    "bedrooms": "መኝታ ክፍሎች",
+    "bathrooms": "መታጠቢያ ክፍሎች",
+    "area": "ስፋት",
+    "description": "መግለጫ",
+    "amenities": "መገልገያዎች",
+    "location": "አካባቢ",
+    "contactLister": "አስመዝጋቢውን ያግኙ",
+    "saveListing": "ንብረቱን ያስቀምጡ",
+    "shareListing": "ንብረቱን ያጋሩ",
+    "reportListing": "ንብረቱን ሪፖርት ያድርጉ",
+    "price": "ዋጋ"
+  },
+  "Auth": {
+    "welcomeBack": "እንኳን ተመለሱ",
+    "createAccount": "መለያዎን ይፍጠሩ",
+    "email": "የኢሜይል አድራሻ",
+    "password": "የይለፍ ቃል",
+    "confirmPassword": "የይለፍ ቃሉን ያረጋግጡ",
+    "forgotPassword": "የይለፍ ቃልዎን ረሱ?",
+    "signIn": "ይግቡ",
+    "signUp": "ይመዝገቡ",
+    "signOut": "ይውጡ",
+    "resetPassword": "የይለፍ ቃል ይቀይሩ"
+  },
+  "Footer": {
+    "about": "ስለ ብሊንካ",
+    "contact": "ያግኙን",
+    "privacy": "የግላዊነት ፖሊሲ",
+    "terms": "ውሎች እና ሁኔታዎች",
+    "copyright": "መብቱ በሙሉ የተጠበቀ ነው።"
+  }
+}

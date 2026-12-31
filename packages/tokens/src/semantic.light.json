@@ -1,0 +1,86 @@
+{
+  "bg": {
+    "canvas": {
+      "$value": "#F7F9FB",
+      "$type": "color"
+    },
+    "surface": {
+      "$value": "{color.neutral.0}",
+      "$type": "color"
+    },
+    "muted": {
+      "$value": "#F3F6F8",
+      "$type": "color"
+    },
+    "inverse": {
+      "$value": "{color.navy.700}",
+      "$type": "color"
+    }
+  },
+  "text": {
+    "primary": {
+      "$value": "{color.navy.900}",
+      "$type": "color"
+    },
+    "secondary": {
+      "$value": "{color.neutral.500}",
+      "$type": "color"
+    },
+    "link": {
+      "$value": "{color.turquoise.700}",
+      "$type": "color"
+    }
+  },
+  "action": {
+    "primary": {
+      "$value": "{color.navy.700}",
+      "$type": "color"
+    },
+    "onPrimary": {
+      "$value": "{color.neutral.0}",
+      "$type": "color"
+    },
+    "accent": {
+      "$value": "{color.turquoise.400}",
+      "$type": "color"
+    }
+  },
+  "status": {
+    "success": {
+      "$value": "{color.teal.400}",
+      "$type": "color"
+    },
+    "successText": {
+      "$value": "{color.teal.700}",
+      "$type": "color"
+    },
+    "warning": {
+      "$value": "{color.yellow.400}",
+      "$type": "color"
+    },
+    "warningText": {
+      "$value": "{color.yellow.700}",
+      "$type": "color"
+    },
+    "danger": {
+      "$value": "{color.red.600}",
+      "$type": "color"
+    }
+  },
+  "border": {
+    "subtle": {
+      "$value": "#DFE4EC",
+      "$type": "color"
+    },
+    "control": {
+      "$value": "#8590A3",
+      "$type": "color"
+    }
+  },
+  "focus": {
+    "ring": {
+      "$value": "{color.navy.700}",
+      "$type": "color"
+    }
+  }
+}

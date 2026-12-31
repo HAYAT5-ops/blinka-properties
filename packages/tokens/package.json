@@ -1,0 +1,9 @@
+{
+  "name": "@blinka/tokens",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "style-dictionary build --config style-dictionary.light.config.mjs && style-dictionary build --config style-dictionary.dark.config.mjs"
+  }
+}

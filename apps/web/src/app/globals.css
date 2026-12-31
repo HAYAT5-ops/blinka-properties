@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Blinka shared design tokens */
+@import "../../../../packages/tokens/build/css/tokens.light.css";
+@import "../../../../packages/tokens/build/css/tokens.dark.css";
+@import "../../../../packages/tokens/build/tailwind/preset.css";
+
+/* Local font assets */
+@import "../../public/fonts/outfit.css";
+@import "../../public/fonts/noto-sans.css";
+@import "../../public/fonts/noto-sans-ethiopic.css";
+
+:root {
+  --font-heading: "Outfit", "Noto Sans Ethiopic", sans-serif;
+  --font-body: "Noto Sans", "Noto Sans Ethiopic", sans-serif;
+}
+
+html {
+  font-family: var(--font-body);
+  background: var(--bk-bg-canvas);
+  color: var(--bk-text-primary);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bk-bg-canvas);
+  color: var(--bk-text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
